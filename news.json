@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "download": "https://example.com/your-new-app.apk",
+  "version": 1,
+  "download": "https://github.com/0000000aas/0-files/raw/023c56f53be9baa88c184cde8cb2733e04e3acd6/Gadreel_Vault_30_v1.0.0_0489fac1-1e5a-4ed9-b357-28003c7f3734.APK",
   "announcements": [
     {"title": "New version is out", "date": "December 29, 2026", "text": "Tap the button below to download the update."}
   ]
