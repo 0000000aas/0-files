@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "download": "https://example.com/your-new-app.apk",
+  "announcements": [
+    {"title": "New version is out", "date": "December 29, 2026", "text": "Tap the button below to download the update."}
+  ]
+}
