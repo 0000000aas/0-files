@@ -1,1 +1,14 @@
-
+{
+ "publicKey": {
+  "crv": "P-256",
+  "ext": true,
+  "key_ops": [
+   "verify"
+  ],
+  "kty": "EC",
+  "x": "GKAdl4Jw-WNUslh9-xXcCt9auavghbHvDV9AgxW5AtY",
+  "y": "-CHnu-viZgSrd5C5YToDMR-AcSZc1OzSQGz3Zo_RA-A"
+ },
+ "users": [],
+ "devices": []
+}
