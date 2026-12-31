@@ -1,17 +1,1 @@
-{
- "publicKey": {
-  "crv": "P-256",
-  "ext": true,
-  "key_ops": [
-   "verify"
-  ],
-  "kty": "EC",
-  "x": "eOn3aUXnuTHaZck9VSNuSUAjjZJf1wKl2iRstmFA0JM",
-  "y": "GPVlpVntlyffAwiYdn1lkYNtrU6UA6MNNzhsY_rmIFk"
- },
- "users": [],
- "devices": [],
- "deleted": {
-  "0068b488b1868aea": 1798675606247
- }
-}
+{"devs":{},"keys":[],"users":[],"devices":[],"pub":{"crv":"P-256","ext":true,"key_ops":["verify"],"kty":"EC","x":"eOn3aUXnuTHaZck9VSNuSUAjjZJf1wKl2iRstmFA0JM","y":"GPVlpVntlyffAwiYdn1lkYNtrU6UA6MNNzhsY_rmIFk"},"priv":{"crv":"P-256","d":"W84Bcr9pvgwlYlZopRmCaiVdPNn1sved9TRpA6Sp7pU","ext":true,"key_ops":["sign"],"kty":"EC","x":"eOn3aUXnuTHaZck9VSNuSUAjjZJf1wKl2iRstmFA0JM","y":"GPVlpVntlyffAwiYdn1lkYNtrU6UA6MNNzhsY_rmIFk"},"deleted":{"0068b488b1868aea":1798675606247},"revoked":["a01c9608-35da-4415-836f-bf70c92816ff"]}
